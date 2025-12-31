@@ -1,0 +1,6 @@
+@Interface_Program_HostAddress = http://localhost:5152
+
+GET {{Interface_Program_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
